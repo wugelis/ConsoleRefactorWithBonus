@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/方案項目/">
+    <File Path=".github/.copilot-instructions.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ConsoleRefactorWithBonus/ConsoleRefactorWithBonus.csproj" Id="cd5438ae-49a3-4af6-98f9-2aac2f2d6d9b" />
+</Solution>
