@@ -9,13 +9,18 @@ namespace ConsoleRefactorWithBonus
     /// <summary>
     /// 員工資料類別
     /// </summary>
-    public class Employss
+    public class Employee
     {
-        public Bonus ProjectBonus(TimeSpan dateRange)
+        private readonly IBonusService _bonusService;
+
+        public Employee()
         {
-            //dateRange.Days.Dump();
-            return new Bonus() { BonusNT = dateRange.Days * 20 };
+            _bonusService = new Bonus();
+        }
+
+        public int ProjectBonus(TimeSpan dateRange)
+        {
+            return _bonusService.GetBonusByEmp(dateRange);
         }
     }
-
 }

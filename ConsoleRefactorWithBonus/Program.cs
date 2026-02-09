@@ -10,11 +10,11 @@ namespace ConsoleRefactorWithBonus
     {
         static void Main(string[] args)
         {
-            Employss employee = new Employss();
+            Employee employee = new Employee();
             TimeSpan timeRange = new DateTime(2026, 2, 1) - new DateTime(2026, 1, 1);
 
-            Bonus myBonus = employee.ProjectBonus(timeRange);
-            Console.WriteLine($"我的獎金為={myBonus.BonusNT}");
+            int myBonus = employee.ProjectBonus(timeRange);
+            Console.WriteLine($"我的獎金為={myBonus}");
             Console.ReadLine();
         }
     }

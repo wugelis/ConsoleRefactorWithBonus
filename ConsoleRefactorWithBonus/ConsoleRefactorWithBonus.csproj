@@ -45,6 +45,7 @@
   <ItemGroup>
     <Compile Include="Bonus.cs" />
     <Compile Include="Employee.cs" />
+    <Compile Include="IBonusService.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
