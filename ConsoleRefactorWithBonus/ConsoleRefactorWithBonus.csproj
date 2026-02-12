@@ -43,9 +43,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Bonus.cs" />
-    <Compile Include="Employee.cs" />
-    <Compile Include="IBonusService.cs" />
+    <Compile Include="Application\Configuration\ApplicationServiceRegistration.cs" />
+    <Compile Include="Application\DTOs\BonusCalculationRequest.cs" />
+    <Compile Include="Application\DTOs\BonusCalculationResponse.cs" />
+    <Compile Include="Application\Interfaces\IEmployeeApplicationService.cs" />
+    <Compile Include="Application\Services\EmployeeApplicationService.cs" />
+    <Compile Include="Domain\Entities\Employee.cs" />
+    <Compile Include="Domain\Services\BonusService.cs" />
+    <Compile Include="Domain\Services\IBonusService.cs" />
+    <Compile Include="Infrastructure\Configuration\InfrastructureServiceRegistration.cs" />
+    <Compile Include="Infrastructure\DependencyInjection\ServiceContainer.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
